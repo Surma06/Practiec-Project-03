@@ -1,0 +1,84 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.hv:hover{
+    background-color: rgb(139, 209, 242);
+    border-radius: 10px;
+}
+.nav-color{
+   background-color: rgb(105, 233, 255);
+  
+}
+.nav-color a{
+    color: #0b05ab;
+}
+.img{
+    width: 50px;
+    height: 40px;
+}
+.cart a:hover{
+    color: #7c78ed;
+}
+.card img{
+    height: 250px;
+}
+.pro-c{
+    position: relative;
+}
+.pro-c .hard{
+    position: absolute;
+    top: 10px;
+    left: 90%;
+    color: #000dff;
+}
+.hard:hover{
+    color: rgb(255, 6, 6);
+    transform: scale(0.6);
+}
+.pro-c .hard{
+    position: absolute;
+    top: 10px;
+    left: 90%;
+    color: #000dff;
+}
+
+.stock{
+    position: absolute;
+    background-color: green;
+    z-index: 5px;
+    top: 10px;
+    left: 8px;
+    font-size: 1rem;
+    border-radius: 3px;
+    padding: 4px 6px;
+    color: white;
+
+}
+.stock:hover{
+    background-color: rgb(14, 167, 39);
+}
+.f-link ul li{
+    list-style: none;
+
+}
+.f-link ul li a{
+    text-decoration: none;
+    color: white;
+    
+}
+.cp-t h2 p{
+    color: white;
+}
+.img-joom{
+   
+    overflow: hidden;
+}
+.img-joom img{
+    object-fit: cover;
+    transition: 0.5s;
+}
+.img-joom img:hover{
+    transform: scale(1.2);
+}
